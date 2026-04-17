@@ -1,5 +1,5 @@
 # Usuarios / Auth
-** Encargado : Sofia Rivera Fernandez **
+**Encargado : Sofia Rivera Fernandez**
 |Elemento | Descripción |
 |---------|-------------|
 |Nombre de la historia de usuario | Registro de usuario|
