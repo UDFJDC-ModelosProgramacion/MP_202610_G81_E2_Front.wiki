@@ -33,9 +33,7 @@
 |Nombre de la historia de usuario | Crear shelter.|
 |Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción.|
 |Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa.<br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
-|Mockup|
-<img alt="Captura de pantalla 2026-04-19 a las 10 43 23 a  m" src="https://github.com/user-attachments/assets/2fab40db-22a8-4428-b418-4bc6a779f7c1" />
- |
+|Mockup|<img alt="Captura de pantalla 2026-04-19 a las 10 48 46 a  m" src="https://github.com/user-attachments/assets/9993aa50-9139-4ee6-a6a8-7de842b1aa63" /> |
  
 
 
