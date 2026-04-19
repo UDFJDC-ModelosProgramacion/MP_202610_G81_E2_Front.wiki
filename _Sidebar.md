@@ -1,6 +1,6 @@
 ## Navegación Front
 
-* [[Página Principal Wiki Frontend]]
+* [[Home]]
 
 ### Historias de Usuario
 * [[Definición de las Historias de Usuario]]
