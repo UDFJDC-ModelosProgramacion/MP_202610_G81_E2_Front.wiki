@@ -134,8 +134,5 @@
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
 
-# Refugios / Shelters
-**Encargado : Karen Johanna Cabezas Herrera**
-|Elemento | Descripción|
-|---------|------------|
+
 
