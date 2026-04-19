@@ -7,7 +7,7 @@
 | Sergio Leonardo Moreno Granado | Pets           | HU07 Crear mascota<br>HU08 Listar mascotas<br>HU09 Ver detalle de mascota |
 | Anderson Danilo Bonilla Martínez | Adopciones     | HU10 Solicitar<br>HU11 Aprobar/Rechazar<br>HU12 Ver estado |
 | Juan David Díaz Páez | Reviews/Extras | HU13 Crear review<br>HU14 Ver reviews<br>HU15 Historia éxito |
-| Por definir | Veterinarios/Clínica | HU16 Registrar<br>HU17 Listar<br>HU18 Ver detalle |
+| Sergio Moreno y Juan Páez | Veterinarios/Clínica | HU16 Registrar<br>HU17 Listar<br>HU18 Ver detalle |
 
 # Detalle HU y Mockup
 
