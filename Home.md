@@ -10,4 +10,4 @@
 
 # [Detalle HU y Mockup](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Front/wiki/DETALLADO-DE-HISTORIAS)
 
-*Para revisar las historias detalladas con sus respectivos criterios de aceptación y mockUps, favor consultar directamente el archivo de [Detalle HU y Mockup](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Front/wiki/DETALLADO-DE-HISTORIAS).*
+*Para revisar las historias detalladas con sus respectivos criterios de aceptación y mockUps, favor consultar directamente el archivo de [Detallado de Historias](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Front/wiki/DETALLADO-DE-HISTORIAS).*
