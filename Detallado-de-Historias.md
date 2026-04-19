@@ -94,7 +94,9 @@
 |---------|------------|
 |Nombre de la historia de usuario | Aprobar o rechazar solicitud de adopción|
 |Resumen de la historia de usuario | Como shelter quiero aprobar o rechazar una solicitud de adopción para gestionar de forma segura y ordenada la entrega de una mascota.|
-|Criterios de aceptación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br>2. Se puede visualizar la información básica del adoptante y de la mascota asociada a la solicitud.<br>3. El shelter puede aprobar una solicitud pendiente.<br>4. El shelter puede rechazar una solicitud pendiente.<br>5. El sistema actualiza el estado de la solicitud según la decisión tomada.<br>6. Se muestra confirmación cuando la solicitud es aprobada o rechazada correctamente.|
+|Criterios de acep
+<img width="806" height="594" alt="Captura de pantalla 2026-04-19 011702" src="https://github.com/user-attachments/assets/2812adf2-57d6-4237-96e0-92db2eec71a8" />
+tación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br>2. Se puede visualizar la información básica del adoptante y de la mascota asociada a la solicitud.<br>3. El shelter puede aprobar una solicitud pendiente.<br>4. El shelter puede rechazar una solicitud pendiente.<br>5. El sistema actualiza el estado de la solicitud según la decisión tomada.<br>6. Se muestra confirmación cuando la solicitud es aprobada o rechazada correctamente.|
 |Mockup|<img width="991" height="571" alt="Captura de pantalla 2026-04-19 013121" src="https://github.com/user-attachments/assets/bef287a8-98fc-4b3a-a28d-441d2fbc18b7" />|
 
 ## HU12
