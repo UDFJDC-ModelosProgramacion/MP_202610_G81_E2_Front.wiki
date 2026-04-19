@@ -27,9 +27,9 @@
 **Encargado: Anderson Danilo Bonilla Martínez**
 |ID|Nombre|Resumen|Detalla|Revisa|
 |--|------|-------|-------|------|
-|HU10 | Como adoptante quiero solicitar la adopción de una mascota para iniciar formalmente el proceso de adopción. | Persona 4 | Persona 5 |
-|HU11 | Aprobar/Rechazar | Como refugio quiero aprobar o rechazar una solicitud de adopción para gestionar de forma segura y ordenada la entrega de una mascota. | Persona 4 | Persona 5 |
-|HU12 | Ver estado | Como adoptante quiero consultar el estado de mi solicitud de adopción para conocer el avance del proceso y tomar acciones si es necesario. | Persona 4 | Persona 5 |
+|HU10 | Solicitar | Como adoptante quiero solicitar la adopción de una mascota. | Persona 4 | Persona 5 |
+|HU11 | Aprobar/Rechazar | Como refugio quiero aprobar o rechazar una solicitud de adopción. | Persona 4 | Persona 5 |
+|HU12 | Ver estado | Como adoptante quiero ver el estado de mi solicitud de adopción. | Persona 4 | Persona 5 |
 
 # Reviews / Extras
 **Encargado: Juan David Díaz Páez**
