@@ -59,8 +59,8 @@
 |---------|------------|
 |Nombre de la historia de usuario | Crear mascota|
 |Resumen de la historia de usuario | Como refugio quiero registrar una nueva mascota en el sistema para ponerla en adopción.|
-|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
-|Mockup| <img alt="1" src="https://github.com/user-attachments/assets/b0cdd0f2-209d-473e-aca0-4693016bbb03" /> |
+|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, sexo, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
+|Mockup| <img alt="1" src="https://github.com/user-attachments/assets/ae340cf6-a311-48a1-b17e-020e1437a90c" /> |
 
 ## HU08
 |Elemento | Descripción|
@@ -76,7 +76,7 @@
 |Nombre de la historia de usuario | Ver detalle de mascota|
 |Resumen de la historia de usuario | Como adoptante quiero ver el detalle completo de una mascota incluyendo su historia médica.|
 |Criterios de aceptación |1. Se debe retornar toda la información básica de la mascota y del refugio en que se encuentra.<br>2. Se debe adjuntar la lista de vacunas e historia clínica desde la base de datos real (no mocks en memoria).<br>3. Se deben enlistar los IDs de los procesos de adopción asociados para llevar un control.|
-|Mockup| <img alt="Agregar mascota" src="https://github.com/user-attachments/assets/f3338b7b-f189-4f07-bb19-fddd6967f0ce" /> |
+|Mockup| <img width="1080" height="1080" alt="3" src="https://github.com/user-attachments/assets/420ba637-7acc-4993-8e72-d7f69078ec0a" /> |
 
 # Adopciones
 **Encargado : Anderson Danilo Bonilla Martínez**
