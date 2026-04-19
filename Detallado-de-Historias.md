@@ -133,3 +133,30 @@
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas de una mascota cuyo proceso de adopción haya sido exitoso.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
+
+# Veterinarios / Clínica
+**Encargado : Sergio Moreno y Juan Díaz**
+
+## HU16
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Registrar veterinario.|
+|Resumen de la historia de usuario | Como administrador de refugio quiero registrar un veterinario en el sistema para asociarlo a los procesos médicos de las mascotas.|
+|Criterios de aceptación |1. El sistema permite ingresar los datos básicos del veterinario y su número de licencia.<br>2. Se puede asociar el veterinario a un refugio específico y definir sus especialidades.<br>3. El sistema valida que la información requerida esté presente y guarda el registro.<br>4. Se muestra un indicativo de registro exitoso.|
+|Mockup| *Pendiente de diseño para vista de administradores* |
+
+## HU17
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Listar veterinarios.|
+|Resumen de la historia de usuario | Como usuario quiero listar los veterinarios registrados, filtrando por especialidad o refugio, para ver la disponibilidad clínica.|
+|Criterios de aceptación |1. El sistema lista todos los veterinarios con su información principal.<br>2. Permite el filtrado por `speciality` o por el ID del `shelter`.<br>3. Se visualiza de manera clara la licencia y medios de contacto.|
+|Mockup| *Pendiente de diseño* |
+
+## HU18
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Ver detalle de veterinario.|
+|Resumen de la historia de usuario | Como usuario quiero ver el detalle de un veterinario, incluyendo su número de licencia y agenda, para evaluar su disponibilidad.|
+|Criterios de aceptación |1. Al seleccionar un veterinario, el sistema despliega toda su información personal, de contacto y especialidades.<br>2. Se muestra el horario de disponibilidad (`availabilitySchedule`).<br>3. Muestra correctamente si pertenece a algún refugio.|
+|Mockup| *Pendiente de diseño* |
