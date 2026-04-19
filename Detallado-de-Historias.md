@@ -135,7 +135,7 @@
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
 
 # Veterinarios / Clínica
-**Encargado : Por definir**
+**Encargado : Sofía Rivera Fernández**
 
 ## HU16
 |Elemento | Descripción|
@@ -162,7 +162,7 @@
 |Mockup| *Pendiente de diseño* |
 
 # Historial Médico / Eventos
-**Encargado : Sofía Rivera Fernández**
+**Encargado : Karen Johanna Cabezas Herrera**
 
 ## HU19
 |Elemento | Descripción|
@@ -181,7 +181,7 @@
 |Mockup| *Pendiente de diseño* |
 
 # Procesos de Adopción Extendidos
-**Encargado : Karen Johanna Cabezas Herrera**
+**Encargado : Sergio Leonardo Moreno Granado**
 
 ## HU21
 |Elemento | Descripción|
@@ -219,7 +219,7 @@
 |Mockup| *Pendiente de diseño* |
 
 # Multimedia de Refugios
-**Encargado : Sergio Leonardo Moreno Granado**
+**Encargado : Juan David Díaz Páez**
 
 ## HU25
 |Elemento | Descripción|
