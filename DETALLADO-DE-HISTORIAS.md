@@ -59,10 +59,8 @@
 |---------|------------|
 |Nombre de la historia de usuario | Crear mascota|
 |Resumen de la historia de usuario | Como refugio quiero registrar una nueva mascota en el sistema para ponerla en adopción.|
-|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. A
-<img alt="1" src="https://github.com/user-attachments/assets/b0cdd0f2-209d-473e-aca0-4693016bbb03" />
-utomáticamente se creará con el estado "IN_SHELTER".|
-|Mockup|  |
+|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
+|Mockup| <img alt="1" src="https://github.com/user-attachments/assets/b0cdd0f2-209d-473e-aca0-4693016bbb03" /> |
 
 ## HU08
 |Elemento | Descripción|
