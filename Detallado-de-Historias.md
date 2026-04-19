@@ -32,8 +32,13 @@
 |---------|------------|
 |Nombre de la historia de usuario | Crear shelter.|
 |Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción.|
-|Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa. <br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
-|Mockup| |
+|Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa.
+ alt="Captura de pantalla 2026-04-19 a las 10 48 46 a  m" src="https://github.com/user-attachments/assets/4fe6c9cf-f232-4b00-9e31-d8cc21fb1191" />
+ <br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
+|Mockup|  alt="Captura de pantalla 2026-04-19 a las 10 48 46 a  m" src="https://github.com/user-attachments/assets/4fe6c9cf-f232-4b00-9e31-d8cc21fb1191" />
+ <br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.
+alt="Captura de pantalla 2026-04-19 a las 10 49 23 a  m" src="https://github.com/user-attachments/assets/5b7955e2-c148-4e14-a09c-5c99ea11c94c" />
+| |
 
 ## HU05
 |Elemento | Descripción|
@@ -131,3 +136,9 @@
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas de una mascota cuyo proceso de adopción haya sido exitoso.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
+
+# Refugios / Shelters
+**Encargado : Karen Johanna Cabezas Herrera**
+|Elemento | Descripción|
+|---------|------------|
+
