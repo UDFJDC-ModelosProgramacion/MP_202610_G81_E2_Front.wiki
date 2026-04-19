@@ -143,7 +143,7 @@
 |Nombre de la historia de usuario | Registrar veterinario.|
 |Resumen de la historia de usuario | Como administrador de refugio quiero registrar un veterinario en el sistema para asociarlo a los procesos médicos de las mascotas.|
 |Criterios de aceptación |1. El sistema permite ingresar los datos básicos del veterinario y su número de licencia.<br>2. Se puede asociar el veterinario a un refugio específico y definir sus especialidades.<br>3. El sistema valida que la información requerida esté presente y guarda el registro.<br>4. Se muestra un indicativo de registro exitoso.|
-|Mockup| *Pendiente de diseño para vista de administradores* |
+|Mockup| <img width="657" height="515" alt="image" src="https://github.com/user-attachments/assets/b669c1d4-3368-4e72-9fa8-6c314212c9f3" /><img width="598" height="515" alt="image" src="https://github.com/user-attachments/assets/8a4b0f6d-692b-4387-a4e3-8769eecb3360" /> |
 
 ## HU17
 |Elemento | Descripción|
@@ -151,7 +151,7 @@
 |Nombre de la historia de usuario | Listar veterinarios.|
 |Resumen de la historia de usuario | Como usuario quiero listar los veterinarios registrados, filtrando por especialidad o refugio, para ver la disponibilidad clínica.|
 |Criterios de aceptación |1. El sistema lista todos los veterinarios con su información principal.<br>2. Permite el filtrado por `speciality` o por el ID del `shelter`.<br>3. Se visualiza de manera clara la licencia y medios de contacto.|
-|Mockup| *Pendiente de diseño* |
+|Mockup|_**Visulización general**_<br> <img width="564" height="265" alt="image" src="https://github.com/user-attachments/assets/c9be0bf9-3cda-4158-bd70-2c28236520f0" /><br>**Filtros**<br><img width="407" height="308" alt="image" src="https://github.com/user-attachments/assets/ba0bb9a8-ce91-474b-84b2-c5c9151ee176" /><img width="407" height="308" alt="image" src="https://github.com/user-attachments/assets/ed043f78-5517-4441-afe3-1fa3d70c2ab6" />|
 
 ## HU18
 |Elemento | Descripción|
@@ -159,7 +159,7 @@
 |Nombre de la historia de usuario | Ver detalle de veterinario.|
 |Resumen de la historia de usuario | Como usuario quiero ver el detalle de un veterinario, incluyendo su número de licencia y agenda, para evaluar su disponibilidad.|
 |Criterios de aceptación |1. Al seleccionar un veterinario, el sistema despliega toda su información personal, de contacto y especialidades.<br>2. Se muestra el horario de disponibilidad (`availabilitySchedule`).<br>3. Muestra correctamente si pertenece a algún refugio.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img width="747" height="499" alt="image" src="https://github.com/user-attachments/assets/88152f4b-1a30-4a07-ad9c-a4970730f0b9" /><img width="754" height="247" alt="image" src="https://github.com/user-attachments/assets/e00d3a30-e2ef-442d-b062-34a433500d16" />|
 
 # Historial Médico / Eventos
 **Encargado : Karen Johanna Cabezas Herrera**
