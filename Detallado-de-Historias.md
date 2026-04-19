@@ -51,7 +51,7 @@
 |Nombre de la historia de usuario | Ver detalle de shelter.|
 |Resumen de la historia de usuario | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto.|
 |Criterios de aceptación |1. Al seleccionar un refugio, el sistema muestra sus datos de contacto y ubicación detalladamente. <br>2. Se muestra la lista de mascotas disponibles para adopción en dicho refugio. <br>3. Si el refugio no existe, se maneja el error adecuadamente. <br>4. La navegación desde la lista al detalle es fluida.|
-|Mockup|<img width="431" height="441" alt="Captura de pantalla 2026-04-19 a las 10 50 01 a  m" src="https://github.com/user-attachments/assets/18251f79-22a1-431e-9467-9a0853a68a4a" />|
+|Mockup|<img width="427" height="492" alt="Captura de pantalla 2026-04-19 a las 11 18 15 a  m" src="https://github.com/user-attachments/assets/afdb9c6e-a70c-44a4-a23d-4c4e18f8a541" />|
 
 # Mascotas / Pets
 **Encargado : Sergio Leonardo Moreno Granado**
