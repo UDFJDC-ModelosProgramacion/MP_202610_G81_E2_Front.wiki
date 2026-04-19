@@ -3,25 +3,25 @@
 ## HU01
 |Elemento | Descripción |
 |---------|-------------|
-|Nombre de la historia de usuario | Registro de usuario|
-|Resumen de la historia de usuario | Como usuario quiero registrarme para acceder al sistema|
-|Criterios de aceptación |1. El sistema permite ingresar nombre, correo y contraseña. <br>2. El correo debe ser único en el sistema. <br>3. La contraseña debe cumplir una longitud mínima. <br>4. Todos los campos son obligatorios. <br>5. El sistema registra el usuario correctamente. <br>6. Se muestra confirmación de registro exitoso|
+|Nombre de la historia de usuario | Registro de usuario.|
+|Resumen de la historia de usuario | Como usuario quiero registrarme para acceder al sistema.|
+|Criterios de aceptación |1. El sistema permite ingresar nombre, correo y contraseña. <br>2. El correo debe ser único en el sistema. <br>3. La contraseña debe cumplir una longitud mínima. <br>4. Todos los campos son obligatorios. <br>5. El sistema registra el usuario correctamente. <br>6. Se muestra confirmación de registro exitoso.|
 |Mockup|<img width="270" height="400" alt="image" src="https://github.com/user-attachments/assets/5dbfc0f5-7cd4-40cf-820b-7451474c8ca2" /> |
 
 ## HU02
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Inicio de sesión|
-|Resumen de la historia de usuario | Como usuario quiero iniciar sesión para acceder a mi cuenta|
-|Criterios de aceptación |1. El usuario puede ingresar correo y contraseña. <br>2. El sistema valida las credenciales. <br>3. Si los datos son correctos, permite el acceso. <br>4. Si los datos son incorrectos, muestra mensaje de error. <br>5. No permite campos vacíos. <br>6. Redirige al usuario al inicio después de ingresar |
+|Nombre de la historia de usuario | Inicio de sesión.|
+|Resumen de la historia de usuario | Como usuario quiero iniciar sesión para acceder a mi cuenta.|
+|Criterios de aceptación |1. El usuario puede ingresar correo y contraseña. <br>2. El sistema valida las credenciales. <br>3. Si los datos son correctos, permite el acceso. <br>4. Si los datos son incorrectos, muestra mensaje de error. <br>5. No permite campos vacíos. <br>6. Redirige al usuario al inicio después de ingresar.|
 |Mockup|<img width="300" height="370" alt="image" src="https://github.com/user-attachments/assets/f27fae74-1bfc-4edf-ae69-55de9b2807f2" />|
 
 ## HU03
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Editar perfil|
-|Resumen de la historia de usuario | Como usuario quiero editar mi información para mantener mis datos actualizados|
-|Criterios de aceptación |1. El usuario puede visualizar su información actual. <br>2. El usuario puede modificar sus datos personales. <br>3. El sistema guarda los cambios realizados. <br>4. Se validan los campos obligatorios. <br>5. El sistema muestra confirmación al actualizar. <br>6. Los cambios se reflejan correctamente en el perfil |
+|Nombre de la historia de usuario | Editar perfil.|
+|Resumen de la historia de usuario | Como usuario quiero editar mi información para mantener mis datos actualizados.|
+|Criterios de aceptación |1. El usuario puede visualizar su información actual. <br>2. El usuario puede modificar sus datos personales. <br>3. El sistema guarda los cambios realizados. <br>4. Se validan los campos obligatorios. <br>5. El sistema muestra confirmación al actualizar. <br>6. Los cambios se reflejan correctamente en el perfil.|
 |Mockup|<img width="270" height="400" alt="image" src="https://github.com/user-attachments/assets/89446ea9-a04a-4068-aa40-75e5df0ecd17" />|
 
 # Refugios / Shelters
@@ -30,24 +30,24 @@
 ## HU04
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Crear shelter|
-|Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción|
+|Nombre de la historia de usuario | Crear shelter.|
+|Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción.|
 |Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa. <br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
 |Mockup| |
 
 ## HU05
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Listar shelters|
-|Resumen de la historia de usuario | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción|
+|Nombre de la historia de usuario | Listar shelters.|
+|Resumen de la historia de usuario | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción.|
 |Criterios de aceptación |1. El sistema muestra una lista de todos los refugios registrados. <br>2. Se muestra información básica de cada refugio en la lista. <br>3. Si no hay refugios registrados, se muestra un mensaje indicando que no hay resultados. <br>4. La lista se visualiza de forma clara y ordenada.|
 |Mockup| |
 
 ## HU06
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Ver detalle de shelter|
-|Resumen de la historia de usuario | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto|
+|Nombre de la historia de usuario | Ver detalle de shelter.|
+|Resumen de la historia de usuario | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto.|
 |Criterios de aceptación |1. Al seleccionar un refugio, el sistema muestra sus datos de contacto y ubicación detalladamente. <br>2. Se muestra la lista de mascotas disponibles para adopción en dicho refugio. <br>3. Si el refugio no existe, se maneja el error adecuadamente. <br>4. La navegación desde la lista al detalle es fluida.|
 |Mockup| |
 
@@ -57,7 +57,7 @@
 ## HU07
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Crear mascota|
+|Nombre de la historia de usuario | Crear mascota.|
 |Resumen de la historia de usuario | Como refugio quiero registrar una nueva mascota en el sistema para ponerla en adopción.|
 |Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, sexo, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
 |Mockup| <img alt="1" src="https://github.com/user-attachments/assets/ae340cf6-a311-48a1-b17e-020e1437a90c" /> |
@@ -65,7 +65,7 @@
 ## HU08
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Listar mascotas|
+|Nombre de la historia de usuario | Listar mascotas.|
 |Resumen de la historia de usuario | Como usuario quiero ver una lista de mascotas disponibles en el sistema.|
 |Criterios de aceptación |1. El listado debe devolver todos los datos con la relación simplificada del refugio (DetailDTO).<br>2. Debe permitir la búsqueda/filtrado opcional por: raza (`breed`), tamaño (`size`) y temperamento (`temperament`).|
 |Mockup| <img alt="2" src="https://github.com/user-attachments/assets/38fcbde5-8f75-4122-a7d2-c3f028029457" /> |
@@ -73,7 +73,7 @@
 ## HU09
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Ver detalle de mascota|
+|Nombre de la historia de usuario | Ver detalle de mascota.|
 |Resumen de la historia de usuario | Como adoptante quiero ver el detalle completo de una mascota incluyendo su historia médica.|
 |Criterios de aceptación |1. Se debe retornar toda la información básica de la mascota y del refugio en que se encuentra.<br>2. Se debe adjuntar la lista de vacunas e historia clínica desde la base de datos real (no mocks en memoria).<br>3. Se deben enlistar los IDs de los procesos de adopción asociados para llevar un control.|
 |Mockup| <img alt="3" src="https://github.com/user-attachments/assets/420ba637-7acc-4993-8e72-d7f69078ec0a" /> |
@@ -84,7 +84,7 @@
 ## HU10
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Solicitar adopción|
+|Nombre de la historia de usuario | Solicitar adopción.|
 |Resumen de la historia de usuario | Como adoptante quiero solicitar la adopción de una mascota para iniciar formalmente el proceso de adopción.|
 |Criterios de aceptación |1. El sistema permite seleccionar una mascota disponible para adopción.<br>2. El sistema muestra un formulario para registrar la solicitud de adopción.<br>3. No se permite enviar la solicitud si no hay una mascota seleccionada.<br>4. La solicitud queda asociada al adoptante que la realiza.<br>5. La solicitud queda registrada con un estado inicial en el sistema.<br>6. Se muestra confirmación cuando la solicitud se registra correctamente.|
 |Mockup|<img width="806" height="594" alt="Captura de pantalla 2026-04-19 011702" src="https://github.com/user-attachments/assets/e4b76a6b-ff42-4d95-a84f-995598691e43" /> |
@@ -92,17 +92,15 @@
 ## HU11
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Aprobar o rechazar solicitud de adopción|
+|Nombre de la historia de usuario | Aprobar o rechazar solicitud de adopción.|
 |Resumen de la historia de usuario | Como shelter quiero aprobar o rechazar una solicitud de adopción para gestionar de forma segura y ordenada la entrega de una mascota.|
-|Criterios de acep
-<img width="806" height="594" alt="Captura de pantalla 2026-04-19 011702" src="https://github.com/user-attachments/assets/2812adf2-57d6-4237-96e0-92db2eec71a8" />
-tación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br>2. Se puede visualizar la información básica del adoptante y de la mascota asociada a la solicitud.<br>3. El shelter puede aprobar una solicitud pendiente.<br>4. El shelter puede rechazar una solicitud pendiente.<br>5. El sistema actualiza el estado de la solicitud según la decisión tomada.<br>6. Se muestra confirmación cuando la solicitud es aprobada o rechazada correctamente.|
+|Criterios de aceptación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br>2. Se puede visualizar la información básica del adoptante y de la mascota asociada a la solicitud.<br>3. El shelter puede aprobar una solicitud pendiente.<br>4. El shelter puede rechazar una solicitud pendiente.<br>5. El sistema actualiza el estado de la solicitud según la decisión tomada.<br>6. Se muestra confirmación cuando la solicitud es aprobada o rechazada correctamente.|
 |Mockup|<img width="991" height="571" alt="Captura de pantalla 2026-04-19 013121" src="https://github.com/user-attachments/assets/bef287a8-98fc-4b3a-a28d-441d2fbc18b7" />|
 
 ## HU12
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Ver estado de solicitud de adopción|
+|Nombre de la historia de usuario | Ver estado de solicitud de adopción.|
 |Resumen de la historia de usuario | Como adoptante quiero consultar el estado de mi solicitud de adopción para conocer el avance del proceso.|
 |Criterios de aceptación |1. El sistema muestra al adoptante la lista de sus solicitudes de adopción.<br>2. Cada solicitud muestra la mascota asociada y la fecha de registro.<br>3. El sistema muestra el estado actual de cada solicitud.<br>4. El adoptante puede ver el detalle de una solicitud específica.<br>5. Solo se muestran las solicitudes del adoptante autenticado.<br>6. Si no existen solicitudes registradas, el sistema muestra un mensaje informativo.|
 |Mockup|<img width="948" height="561" alt="Captura de pantalla 2026-04-19 012628" src="https://github.com/user-attachments/assets/f8bfdd4d-2c90-4840-9331-1292175bc578" />|
@@ -113,7 +111,7 @@ tación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br
 ## HU13
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Crear reseña|
+|Nombre de la historia de usuario | Crear reseña.|
 |Resumen de la historia de usuario | Como adoptante quiero crear una reseña a una mascota.|
 |Criterios de aceptación |1. Se debe tener una mascota para calificar y una calificación de 1 a 10.<br>2. Para poder calificar se necesita tener un proceso de adopción asociado.<br>3. Se registra la fecha en la que se hizo la reseña y el adoptante que lo hizo.|
 |Mockup| <img width="653" height="367" alt="HU13_MP2Front" src="https://github.com/user-attachments/assets/c83dd57d-0774-4b57-bbe9-331f7ec39ca9" />|
@@ -121,7 +119,7 @@ tación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br
 ## HU14
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Revisar reseña|
+|Nombre de la historia de usuario | Revisar reseña.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas hechas a una mascota.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas calificadas las cuales tienen una lista de reseñas hechas con anterioridad con su calificación promedio.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, fecha de la reseña y calificación.|
 |Mockup| <img width="649" height="365" alt="HU14_MP2Front" src="https://github.com/user-attachments/assets/e7fdbe95-87c8-4a29-a58a-391615e19541" />|
@@ -129,7 +127,7 @@ tación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br
 ## HU15
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Historia de éxito|
+|Nombre de la historia de usuario | Historia de éxito.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas de una mascota cuyo proceso de adopción haya sido exitoso.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
