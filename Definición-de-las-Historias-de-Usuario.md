@@ -1,5 +1,5 @@
 # Usuarios / Auth
-**Encargado: Sofía Rivera Fernández**
+**Encargado : Sofía Rivera Fernández**
 ## HU01
 |Elemento | Descripción |
 |---------|-------------|
@@ -25,7 +25,7 @@
 |Mockup|<img width="270" height="400" alt="image" src="https://github.com/user-attachments/assets/89446ea9-a04a-4068-aa40-75e5df0ecd17" />|
 
 # Refugios / Shelters
-**Encargado: Karen Johanna Cabezas Herrera**
+**Encargado : Karen Johanna Cabezas Herrera**
 
 ## HU04
 |Elemento | Descripción|
@@ -54,7 +54,7 @@
 |Mockup|<img width="427" height="492" alt="Captura de pantalla 2026-04-19 a las 11 18 15 a  m" src="https://github.com/user-attachments/assets/afdb9c6e-a70c-44a4-a23d-4c4e18f8a541" />|
 
 # Mascotas / Pets
-**Encargado: Sergio Leonardo Moreno Granado**
+**Encargado : Sergio Leonardo Moreno Granado**
 
 ## HU07
 |Elemento | Descripción|
@@ -81,7 +81,7 @@
 |Mockup| <img alt="3" src="https://github.com/user-attachments/assets/420ba637-7acc-4993-8e72-d7f69078ec0a" /> |
 
 # Adopciones
-**Encargado: Anderson Danilo Bonilla Martínez**
+**Encargado : Anderson Danilo Bonilla Martínez**
 
 ## HU10
 |Elemento | Descripción|
@@ -108,7 +108,7 @@
 |Mockup|<img alt="Captura de pantalla 2026-04-19 012628" src="https://github.com/user-attachments/assets/f8bfdd4d-2c90-4840-9331-1292175bc578" />|
 
 # Reviews / Extras
-**Encargado: Juan David Díaz Páez**
+**Encargado : Juan David Díaz Páez**
 
 ## HU13
 |Elemento | Descripción|
@@ -135,7 +135,7 @@
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
 
 # Veterinarios / Clínica
-**Encargados: Sergio Moreno y Juan Díaz**
+**Encargado : Por definir**
 
 ## HU16
 |Elemento | Descripción|
@@ -159,4 +159,72 @@
 |Nombre de la historia de usuario | Ver detalle de veterinario.|
 |Resumen de la historia de usuario | Como usuario quiero ver el detalle de un veterinario, incluyendo su número de licencia y agenda, para evaluar su disponibilidad.|
 |Criterios de aceptación |1. Al seleccionar un veterinario, el sistema despliega toda su información personal, de contacto y especialidades.<br>2. Se muestra el horario de disponibilidad (`availabilitySchedule`).<br>3. Muestra correctamente si pertenece a algún refugio.|
+|Mockup| *Pendiente de diseño* |
+
+# Historial Médico / Eventos
+**Encargado : Sofía Rivera Fernández**
+
+## HU19
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Consultar historia médica.|
+|Resumen de la historia de usuario | Como usuario quiero consultar la historia médica de una mascota, incluyendo vacunas y procedimientos, para conocer su estado de salud.|
+|Criterios de aceptación |1. Al consultar la mascota, se debe visualizar su historial clínico en orden cronológico.<br>2. El sistema debe listar todas las vacunas, medicamentos, procedimientos e infecciones asociadas a la mascota.<br>3. Solo usuarios autorizados (adoptantes de la mascota o refugio/veterinarios) pueden ver la historia clínica detallada.|
+|Mockup| *Pendiente de diseño* |
+
+## HU20
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Registrar evento médico.|
+|Resumen de la historia de usuario | Como veterinario quiero registrar eventos médicos (infecciones, medicamentos, vacunas) en el historial de una mascota para mantener el control sanitario al día.|
+|Criterios de aceptación |1. El sistema permite seleccionar el tipo de evento médico (infección, medicamento, procedimiento, vacuna).<br>2. El veterinario puede agregar observaciones, fechas de inicio/fin y un archivo adjunto si es necesario.<br>3. El evento queda permanentemente asociado al historial de la mascota.<br>4. Se muestra un mensaje de éxito tras guardar.|
+|Mockup| *Pendiente de diseño* |
+
+# Procesos de Adopción Extendidos
+**Encargado : Karen Johanna Cabezas Herrera**
+
+## HU21
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Periodo de convivencia preliminar.|
+|Resumen de la historia de usuario | Como adoptante o refugio quiero registrar y gestionar un periodo de convivencia de prueba antes de formalizar la adopción.|
+|Criterios de aceptación |1. El refugio puede iniciar un periodo de "Trial Cohabitation" definiendo una fecha de inicio y fin.<br>2. El estado del proceso de adopción cambia a "EN_PRUEBA".<br>3. Al terminar el periodo, el refugio o el adoptante puede registrar observaciones.<br>4. Basado en el registro, el refugio podrá confirmar la adopción final o revertirla.|
+|Mockup| *Pendiente de diseño* |
+
+## HU22
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Registrar devolución de mascota.|
+|Resumen de la historia de usuario | Como refugio quiero registrar la devolución de una mascota adoptada documentando los motivos para actualizar su estado en el sistema.|
+|Criterios de aceptación |1. El sistema permite registrar una devolución indicando la adopción previa, fecha de la devolución y observaciones correspondientes.<br>2. El estado de la mascota automáticamente vuelve a ser "EN_REFUGIO".<br>3. Se mantiene el historial de la adopción fallida asociado a la mascota para referencia futura.<br>4. Cierre formal e inhabilitación temporal del usuario si aplica según reglas de negocio.|
+|Mockup| *Pendiente de diseño* |
+
+# Comunicación y Alertas
+**Encargado : Anderson Danilo Bonilla Martínez**
+
+## HU23
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Sistema de Mensajes directos.|
+|Resumen de la historia de usuario | Como adoptante o refugio quiero enviar y recibir mensajes directos sobre una mascota o proceso para facilitar la comunicación.|
+|Criterios de aceptación |1. Sistema de chat integrado donde el adoptante y el refugio puedan intercambiar mensajes.<br>2. Solo pueden enviarse mensajes si existe una solicitud de adopción activa entre ambas partes.<br>3. Los mensajes quedan registrados con fecha y remitente.<br>4. Se notifica a la otra parte cuando llega un mensaje nuevo.|
+|Mockup| *Pendiente de diseño* |
+
+## HU24
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Sistema de Notificaciones.|
+|Resumen de la historia de usuario | Como usuario quiero recibir notificaciones del sistema sobre actualizaciones en mis procesos, mensajes y alertas importantes.|
+|Criterios de aceptación |1. El sistema genera notificaciones automáticas al cambiar el estado de una petición de adopción.<br>2. El usuario podrá visualizar un listado de notificaciones recibidas en orden cronológico inverso.<br>3. El sistema permite marcar las notificaciones individuales o masivas como "Leídas".<br>4. El usuario no puede alterar o crear notificaciones falsas.|
+|Mockup| *Pendiente de diseño* |
+
+# Multimedia de Refugios
+**Encargado : Sergio Leonardo Moreno Granado**
+
+## HU25
+|Elemento | Descripción|
+|---------|------------|
+|Nombre de la historia de usuario | Galería y documentos del refugio.|
+|Resumen de la historia de usuario | Como refugio quiero subir y administrar imágenes o videos de mis instalaciones para brindar mayor confianza visual a los adoptantes.|
+|Criterios de aceptación |1. Permite, desde la vista de administración del refugio, cargar múltiples archivos de medios (Shelter Media).<br>2. Los medios se asocian al ID del refugio correspondiente.<br>3. Los visitantes pueden ver esta multimedia como una galería en el detalle del refugio (HU06).<br>4. El administrador del refugio puede eliminar cualquier elemento de su galería en caso de ya no ser pertinente.|
 |Mockup| *Pendiente de diseño* |
