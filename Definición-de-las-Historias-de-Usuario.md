@@ -2,17 +2,17 @@
 **Encargado: Sofía Rivera Fernández**
 |ID|Nombre|Resumen|Detalla|Revisa|
 |--|------|-------|-------|------|
-|HU01 | Registro de usuario | Como usuario quiero registrarme para acceder al sistema | Sofía Rivera | Karen Cabezas |
-|HU02 | Inicio de sesión | Como usuario quiero iniciar sesión para acceder a mi cuenta | Sofía Rivera | Karen Cabezas |
-|HU03 | Editar perfil | Como usuario quiero editar mi información para mantener mis datos actualizados | Sofía Rivera | Karen Cabezas |
+|HU01 | Registro de usuario | Como usuario quiero registrarme para acceder al sistema. | Sofía Rivera | Karen Cabezas |
+|HU02 | Inicio de sesión | Como usuario quiero iniciar sesión para acceder a mi cuenta. | Sofía Rivera | Karen Cabezas |
+|HU03 | Editar perfil | Como usuario quiero editar mi información para mantener mis datos actualizados. | Sofía Rivera | Karen Cabezas |
 
 # Refugios/Shelters
 **Encargado: Karen Johanna Cabezas Herrera**
 |ID|Nombre|Resumen|Detalla|Revisa|
 |--|------|------|------|------|
-|HU04 | Crear shelter | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción | Karen Cabezas | Sergio Moreno |
-|HU05 | Listar shelters | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción | Karen Cabezas | Sergio Moreno|
-|HU06 | Ver detalle de shelter | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto | Karen Cabezas | Sergio Moreno |
+|HU04 | Crear shelter | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción. | Karen Cabezas | Sergio Moreno |
+|HU05 | Listar shelters | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción. | Karen Cabezas | Sergio Moreno|
+|HU06 | Ver detalle de shelter | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto. | Karen Cabezas | Sergio Moreno |
 
 
 # Mascotas / Pets
