@@ -21,7 +21,7 @@
 |---------|------------|
 |Nombre de la historia de usuario | Editar perfil|
 |Resumen de la historia de usuario | Como usuario quiero editar mi información para mantener mis datos actualizados|
-Criterios de aceptación |1. El usuario puede visualizar su información actual. <br>2. El usuario puede modificar sus datos personales. <br>3. El sistema guarda los cambios realizados. <br>4. Se validan los campos obligatorios. <br>5. El sistema muestra confirmación al actualizar. <br>6. Los cambios se reflejan correctamente en el perfil |
+|Criterios de aceptación |1. El usuario puede visualizar su información actual. <br>2. El usuario puede modificar sus datos personales. <br>3. El sistema guarda los cambios realizados. <br>4. Se validan los campos obligatorios. <br>5. El sistema muestra confirmación al actualizar. <br>6. Los cambios se reflejan correctamente en el perfil |
 |Mockup|<img width="270" height="400" alt="image" src="https://github.com/user-attachments/assets/89446ea9-a04a-4068-aa40-75e5df0ecd17" />|
 
 # Refugios / Shelters
@@ -59,7 +59,7 @@ Criterios de aceptación |1. El usuario puede visualizar su información actual.
 |---------|------------|
 |Nombre de la historia de usuario | Crear mascota|
 |Resumen de la historia de usuario | Como refugio quiero registrar una nueva mascota en el sistema para ponerla en adopción.|
-|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
+|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
 |Mockup| |
 
 ## HU08
@@ -67,7 +67,7 @@ Criterios de aceptación |1. El usuario puede visualizar su información actual.
 |---------|------------|
 |Nombre de la historia de usuario | Listar mascotas|
 |Resumen de la historia de usuario | Como usuario quiero ver una lista de mascotas disponibles en el sistema.|
-|Criterios de aceptación |1. El Listado debe devolver todos los datos con la relación simplificada del refugio (DetailDTO).<br>2. Debe permitir la búsqueda/filtrado opcional por: raza (`breed`), tamaño (`size`) y temperamento (`temperament`).|
+|Criterios de aceptación |1. El listado debe devolver todos los datos con la relación simplificada del refugio (DetailDTO).<br>2. Debe permitir la búsqueda/filtrado opcional por: raza (`breed`), tamaño (`size`) y temperamento (`temperament`).|
 |Mockup| |
 
 ## HU09
@@ -121,13 +121,13 @@ Criterios de aceptación |1. El usuario puede visualizar su información actual.
 |---------|------------|
 |Nombre de la historia de usuario | Revisar reseña|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas hechas a una mascota.|
-|Criterios de aceptación |1. Se debe mostrar una lista de mascotas calificadas las cuales tienen una lista de reseñas hechas con anterioridad con su calificacion promedio.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, fecha de la reseña y calificación.|
+|Criterios de aceptación |1. Se debe mostrar una lista de mascotas calificadas las cuales tienen una lista de reseñas hechas con anterioridad con su calificación promedio.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, fecha de la reseña y calificación.|
 |Mockup| <img width="649" height="365" alt="HU14_MP2Front" src="https://github.com/user-attachments/assets/e7fdbe95-87c8-4a29-a58a-391615e19541" />|
 
 ## HU15
 |Elemento | Descripción|
 |---------|------------|
-|Nombre de la historia de usuario | Historia éxito|
+|Nombre de la historia de usuario | Historia de éxito|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas de una mascota cuyo proceso de adopción haya sido exitoso.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
