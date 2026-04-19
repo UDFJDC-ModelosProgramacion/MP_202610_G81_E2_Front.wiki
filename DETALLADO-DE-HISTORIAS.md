@@ -59,8 +59,10 @@
 |---------|------------|
 |Nombre de la historia de usuario | Crear mascota|
 |Resumen de la historia de usuario | Como refugio quiero registrar una nueva mascota en el sistema para ponerla en adopción.|
-|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. Automáticamente se creará con el estado "IN_SHELTER".|
-|Mockup| |
+|Criterios de aceptación |1. Validar que los campos obligatorios (nombre, raza, tamaño, temperamento, foto) vengan correctos en el JSON enviado (JSR-303 `@Valid`).<br>2. Se debe asociar obligatoriamente al ID de un refugio válido.<br>3. A
+<img alt="1" src="https://github.com/user-attachments/assets/b0cdd0f2-209d-473e-aca0-4693016bbb03" />
+utomáticamente se creará con el estado "IN_SHELTER".|
+|Mockup|  |
 
 ## HU08
 |Elemento | Descripción|
@@ -68,7 +70,8 @@
 |Nombre de la historia de usuario | Listar mascotas|
 |Resumen de la historia de usuario | Como usuario quiero ver una lista de mascotas disponibles en el sistema.|
 |Criterios de aceptación |1. El listado debe devolver todos los datos con la relación simplificada del refugio (DetailDTO).<br>2. Debe permitir la búsqueda/filtrado opcional por: raza (`breed`), tamaño (`size`) y temperamento (`temperament`).|
-|Mockup| |
+|Mockup| <img alt="2" src="https://github.com/user-attachments/assets/38fcbde5-8f75-4122-a7d2-c3f028029457" />
+  |
 
 ## HU09
 |Elemento | Descripción|
@@ -76,7 +79,8 @@
 |Nombre de la historia de usuario | Ver detalle de mascota|
 |Resumen de la historia de usuario | Como adoptante quiero ver el detalle completo de una mascota incluyendo su historia médica.|
 |Criterios de aceptación |1. Se debe retornar toda la información básica de la mascota y del refugio en que se encuentra.<br>2. Se debe adjuntar la lista de vacunas e historia clínica desde la base de datos real (no mocks en memoria).<br>3. Se deben enlistar los IDs de los procesos de adopción asociados para llevar un control.|
-|Mockup| |
+|Mockup| <img alt="Agregar mascota" src="https://github.com/user-attachments/assets/f3338b7b-f189-4f07-bb19-fddd6967f0ce" />
+  |
 
 # Adopciones
 **Encargado : Anderson Danilo Bonilla Martínez**
