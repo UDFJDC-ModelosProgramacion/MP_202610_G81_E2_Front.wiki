@@ -3,5 +3,5 @@
 * [[HOME]]
 
 ### Historias de Usuario
-* [[DEFINICION DE LA HISTORIAS DE USUARIO]]
+* [[Definición de las Historias de Usuario]]
 * [[DETALLADO DE HISTORIAS]]
