@@ -1,5 +1,5 @@
 # Usuarios / Auth
-**Encargado : Sofía Rivera Fernández**
+**Encargado: Sofía Rivera Fernández**
 ## HU01
 |Elemento | Descripción |
 |---------|-------------|
@@ -25,7 +25,7 @@
 |Mockup|<img width="270" height="400" alt="image" src="https://github.com/user-attachments/assets/89446ea9-a04a-4068-aa40-75e5df0ecd17" />|
 
 # Refugios / Shelters
-**Encargado : Karen Johanna Cabezas Herrera**
+**Encargado: Karen Johanna Cabezas Herrera**
 
 ## HU04
 |Elemento | Descripción|
@@ -54,7 +54,7 @@
 |Mockup|<img width="427" height="492" alt="Captura de pantalla 2026-04-19 a las 11 18 15 a  m" src="https://github.com/user-attachments/assets/afdb9c6e-a70c-44a4-a23d-4c4e18f8a541" />|
 
 # Mascotas / Pets
-**Encargado : Sergio Leonardo Moreno Granado**
+**Encargado: Sergio Leonardo Moreno Granado**
 
 ## HU07
 |Elemento | Descripción|
@@ -81,7 +81,7 @@
 |Mockup| <img alt="3" src="https://github.com/user-attachments/assets/420ba637-7acc-4993-8e72-d7f69078ec0a" /> |
 
 # Adopciones
-**Encargado : Anderson Danilo Bonilla Martínez**
+**Encargado: Anderson Danilo Bonilla Martínez**
 
 ## HU10
 |Elemento | Descripción|
@@ -108,7 +108,7 @@
 |Mockup|<img alt="Captura de pantalla 2026-04-19 012628" src="https://github.com/user-attachments/assets/f8bfdd4d-2c90-4840-9331-1292175bc578" />|
 
 # Reviews / Extras
-**Encargado : Juan David Díaz Páez**
+**Encargado: Juan David Díaz Páez**
 
 ## HU13
 |Elemento | Descripción|
@@ -135,7 +135,7 @@
 |Mockup| <img width="656" height="366" alt="HU15_MP2Front" src="https://github.com/user-attachments/assets/b7e5d1fe-9ab4-418f-9580-2ef01079d716" />|
 
 # Veterinarios / Clínica
-**Encargado : Sergio Moreno y Juan Díaz**
+**Encargados: Sergio Moreno y Juan Díaz**
 
 ## HU16
 |Elemento | Descripción|
