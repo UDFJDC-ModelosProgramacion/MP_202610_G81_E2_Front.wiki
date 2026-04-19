@@ -116,7 +116,7 @@
 |Nombre de la historia de usuario | Crear reseña.|
 |Resumen de la historia de usuario | Como adoptante quiero crear una reseña a una mascota.|
 |Criterios de aceptación |1. Se debe tener una mascota para calificar y una calificación de 1 a 10.<br>2. Para poder calificar se necesita tener un proceso de adopción asociado.<br>3. Se registra la fecha en la que se hizo la reseña y el adoptante que lo hizo.|
-|Mockup| <img width="653" height="367" alt="HU13_MP2Front" src="https://github.com/user-attachments/assets/c83dd57d-0774-4b57-bbe9-331f7ec39ca9" />|
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/ea2e0ef2-283e-45a2-aec0-1e2f15f0cdf7" /> |
 
 ## HU14
 |Elemento | Descripción|
