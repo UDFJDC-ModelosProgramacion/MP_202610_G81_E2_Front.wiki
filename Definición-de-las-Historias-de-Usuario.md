@@ -1,4 +1,4 @@
-# Usuarios/Auth
+# Usuarios / Auth
 **Encargado: Sofía Rivera Fernández**
 |ID|Nombre|Resumen|Detalla|Revisa|
 |--|------|-------|-------|------|
@@ -6,7 +6,7 @@
 |HU02 | Inicio de sesión | Como usuario quiero iniciar sesión para acceder a mi cuenta. | Sofía Rivera | Karen Cabezas |
 |HU03 | Editar perfil | Como usuario quiero editar mi información para mantener mis datos actualizados. | Sofía Rivera | Karen Cabezas |
 
-# Refugios/Shelters
+# Refugios / Shelters
 **Encargado: Karen Johanna Cabezas Herrera**
 |ID|Nombre|Resumen|Detalla|Revisa|
 |--|------|------|------|------|
