@@ -191,7 +191,7 @@
 |Nombre de la historia de usuario | Periodo de convivencia preliminar.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero registrar y gestionar un periodo de convivencia de prueba antes de formalizar la adopción.|
 |Criterios de aceptación |1. El refugio puede iniciar un periodo de "Trial Cohabitation" definiendo una fecha de inicio y fin.<br>2. El estado del proceso de adopción cambia a "EN_PRUEBA".<br>3. Al terminar el periodo, el refugio o el adoptante puede registrar observaciones.<br>4. Basado en el registro, el refugio podrá confirmar la adopción final o revertirla.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/d4d13dea-48fa-41d1-abcf-4c04a6197a26" />|
 
 ## HU22
 |Elemento | Descripción|
@@ -199,7 +199,7 @@
 |Nombre de la historia de usuario | Registrar devolución de mascota.|
 |Resumen de la historia de usuario | Como refugio quiero registrar la devolución de una mascota adoptada documentando los motivos para actualizar su estado en el sistema.|
 |Criterios de aceptación |1. El sistema permite registrar una devolución indicando la adopción previa, fecha de la devolución y observaciones correspondientes.<br>2. El estado de la mascota automáticamente vuelve a ser "EN_REFUGIO".<br>3. Se mantiene el historial de la adopción fallida asociado a la mascota para referencia futura.<br>4. Cierre formal e inhabilitación temporal del usuario si aplica según reglas de negocio.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/e8c101bb-cde6-4a0f-b020-097a379a182d" /> |
 
 # Comunicación y Alertas
 **Encargado : Anderson Danilo Bonilla Martínez**
@@ -210,7 +210,7 @@
 |Nombre de la historia de usuario | Sistema de Mensajes directos.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero enviar y recibir mensajes directos sobre una mascota o proceso para facilitar la comunicación.|
 |Criterios de aceptación |1. Sistema de chat integrado donde el adoptante y el refugio puedan intercambiar mensajes.<br>2. Solo pueden enviarse mensajes si existe una solicitud de adopción activa entre ambas partes.<br>3. Los mensajes quedan registrados con fecha y remitente.<br>4. Se notifica a la otra parte cuando llega un mensaje nuevo.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/0f84c9f8-3650-4e92-a9bf-f61761df8af7" /> |
 
 ## HU24
 |Elemento | Descripción|
@@ -218,7 +218,7 @@
 |Nombre de la historia de usuario | Sistema de Notificaciones.|
 |Resumen de la historia de usuario | Como usuario quiero recibir notificaciones del sistema sobre actualizaciones en mis procesos, mensajes y alertas importantes.|
 |Criterios de aceptación |1. El sistema genera notificaciones automáticas al cambiar el estado de una petición de adopción.<br>2. El usuario podrá visualizar un listado de notificaciones recibidas en orden cronológico inverso.<br>3. El sistema permite marcar las notificaciones individuales o masivas como "Leídas".<br>4. El usuario no puede alterar o crear notificaciones falsas.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/7d61e0f6-da86-4343-b981-abc765354fad" /> |
 
 # Multimedia de Refugios
 **Encargado : Juan David Díaz Páez**
@@ -229,4 +229,4 @@
 |Nombre de la historia de usuario | Galería y documentos del refugio.|
 |Resumen de la historia de usuario | Como refugio quiero subir y administrar imágenes o videos de mis instalaciones para brindar mayor confianza visual a los adoptantes.|
 |Criterios de aceptación |1. Permite, desde la vista de administración del refugio, cargar múltiples archivos de medios (Shelter Media).<br>2. Los medios se asocian al ID del refugio correspondiente.<br>3. Los visitantes pueden ver esta multimedia como una galería en el detalle del refugio (HU06).<br>4. El administrador del refugio puede eliminar cualquier elemento de su galería en caso de ya no ser pertinente.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/d2e57424-ef6f-477e-8ec1-f56a4c2468f1" />|
