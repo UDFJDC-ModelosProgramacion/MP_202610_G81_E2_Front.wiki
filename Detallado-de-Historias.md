@@ -33,7 +33,7 @@
 |Nombre de la historia de usuario | Crear shelter.|
 |Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción.|
 |Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa.<br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
-|Mockup|<img width="837" height="905" alt="Captura de pantalla 2026-04-19 a las 9 01 55 p  m" src="https://github.com/user-attachments/assets/46be7ef9-de26-4dda-924d-1b95599168c8" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/46be7ef9-de26-4dda-924d-1b95599168c8" />|
  
 
 
@@ -43,7 +43,7 @@
 |Nombre de la historia de usuario | Listar shelters.|
 |Resumen de la historia de usuario | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción.|
 |Criterios de aceptación |1. El sistema muestra una lista de todos los refugios registrados. <br>2. Se muestra información básica de cada refugio en la lista. <br>3. Si no hay refugios registrados, se muestra un mensaje indicando que no hay resultados. <br>4. La lista se visualiza de forma clara y ordenada.|
-|Mockup|<img width="1220" height="910" alt="Captura de pantalla 2026-04-19 a las 9 06 31 p  m" src="https://github.com/user-attachments/assets/f2139c2a-1833-4b72-bc90-ea5570360eb9" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/f2139c2a-1833-4b72-bc90-ea5570360eb9" />|
 
 ## HU06
 |Elemento | Descripción|
@@ -51,7 +51,7 @@
 |Nombre de la historia de usuario | Ver detalle de shelter.|
 |Resumen de la historia de usuario | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto.|
 |Criterios de aceptación |1. Al seleccionar un refugio, el sistema muestra sus datos de contacto y ubicación detalladamente. <br>2. Se muestra la lista de mascotas disponibles para adopción en dicho refugio. <br>3. Si el refugio no existe, se maneja el error adecuadamente. <br>4. La navegación desde la lista al detalle es fluida.|
-|Mockup|<img width="699" height="937" alt="Captura de pantalla 2026-04-19 a las 8 59 16 p  m" src="https://github.com/user-attachments/assets/153bdde2-3b99-4e56-b978-b045dc6732d2" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/153bdde2-3b99-4e56-b978-b045dc6732d2" />|
 
 # Mascotas / Pets
 **Encargado : Sergio Leonardo Moreno Granado**
