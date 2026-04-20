@@ -43,7 +43,7 @@
 |Nombre de la historia de usuario | Listar shelters.|
 |Resumen de la historia de usuario | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción.|
 |Criterios de aceptación |1. El sistema muestra una lista de todos los refugios registrados. <br>2. Se muestra información básica de cada refugio en la lista. <br>3. Si no hay refugios registrados, se muestra un mensaje indicando que no hay resultados. <br>4. La lista se visualiza de forma clara y ordenada.|
-|Mockup||
+|Mockup|<img width="1220" height="910" alt="Captura de pantalla 2026-04-19 a las 9 06 31 p  m" src="https://github.com/user-attachments/assets/f2139c2a-1833-4b72-bc90-ea5570360eb9" />|
 
 ## HU06
 |Elemento | Descripción|
