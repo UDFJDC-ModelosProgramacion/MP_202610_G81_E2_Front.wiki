@@ -78,7 +78,7 @@
 |Nombre de la historia de usuario | Ver detalle de mascota.|
 |Resumen de la historia de usuario | Como adoptante quiero ver el detalle completo de una mascota incluyendo su historia médica.|
 |Criterios de aceptación |1. Se debe retornar toda la información básica de la mascota y del refugio en que se encuentra.<br>2. Se debe adjuntar la lista de vacunas e historia clínica desde la base de datos real (no mocks en memoria).<br>3. Se deben enlistar los IDs de los procesos de adopción asociados para llevar un control.|
-|Mockup| <img alt="3" src="https://github.com/user-attachments/assets/420ba637-7acc-4993-8e72-d7f69078ec0a" /> |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/86777a87-5e8b-41e7-8c18-652087e1e0e5" /> |
 
 # Adopciones
 **Encargado : Anderson Danilo Bonilla Martínez**
