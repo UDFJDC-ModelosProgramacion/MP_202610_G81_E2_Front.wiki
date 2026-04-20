@@ -179,8 +179,8 @@
 |Nombre de la historia de usuario | Registrar evento médico.|
 |Resumen de la historia de usuario | Como veterinario quiero registrar eventos médicos (infecciones, medicamentos, vacunas) en el historial de una mascota para mantener el control sanitario al día.|
 |Criterios de aceptación |1. El sistema permite seleccionar el tipo de evento médico (infección, medicamento, procedimiento, vacuna).<br>2. El veterinario puede agregar observaciones, fechas de inicio/fin y un archivo adjunto si es necesario.<br>3. El evento queda permanentemente asociado al historial de la mascota.<br>4. Se muestra un mensaje de éxito tras guardar.|
-|Mockup| <img width="738" height="547" alt="image" src="https://github.com/user-attachments/assets/8fb1c753-598a-4f8d-afe4-daea60ce533b" /> 
-<img width="739" height="523" alt="image" src="https://github.com/user-attachments/assets/ee39b45e-94db-4361-b7ec-a891e2d854d2" /> |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/8fb1c753-598a-4f8d-afe4-daea60ce533b" /> 
+<img alt="image" src="https://github.com/user-attachments/assets/ee39b45e-94db-4361-b7ec-a891e2d854d2" /> |
 
 # Procesos de Adopción Extendidos
 **Encargado : Sergio Leonardo Moreno Granado**
