@@ -88,7 +88,7 @@
 |Nombre de la historia de usuario | Solicitar adopción.|
 |Resumen de la historia de usuario | Como adoptante quiero solicitar la adopción de una mascota para iniciar formalmente el proceso de adopción.|
 |Criterios de aceptación |1. El sistema permite seleccionar una mascota disponible para adopción.<br>2. El sistema muestra un formulario para registrar la solicitud de adopción.<br>3. No se permite enviar la solicitud si no hay una mascota seleccionada.<br>4. La solicitud queda asociada al adoptante que la realiza.<br>5. La solicitud queda registrada con un estado inicial en el sistema.<br>6. Se muestra confirmación cuando la solicitud se registra correctamente.|
-|Mockup|<img alt="Captura de pantalla 2026-04-19 011702" src="https://github.com/user-attachments/assets/e4b76a6b-ff42-4d95-a84f-995598691e43" /> |
+|Mockup|<img width="1090" height="753" alt="Captura de pantalla 2026-04-19 a las 10 11 51 p  m" src="https://github.com/user-attachments/assets/5d536770-dd9f-4347-8d2a-c544f3b2d203" />|
 
 ## HU11
 |Elemento | Descripción|
