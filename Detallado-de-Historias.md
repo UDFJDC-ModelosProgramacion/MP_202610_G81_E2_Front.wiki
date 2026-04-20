@@ -171,7 +171,7 @@
 |Nombre de la historia de usuario | Consultar historia médica.|
 |Resumen de la historia de usuario | Como usuario quiero consultar la historia médica de una mascota, incluyendo vacunas y procedimientos, para conocer su estado de salud.|
 |Criterios de aceptación |1. Al consultar la mascota, se debe visualizar su historial clínico en orden cronológico.<br>2. El sistema debe listar todas las vacunas, medicamentos, procedimientos e infecciones asociadas a la mascota.<br>3. Solo usuarios autorizados (adoptantes de la mascota o refugio/veterinarios) pueden ver la historia clínica detallada.|
-|Mockup| *Pendiente de diseño* |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/43bc11cd-023f-4b91-b063-9ffda54b2c69" /> |
 
 ## HU20
 |Elemento | Descripción|
