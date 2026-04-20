@@ -70,7 +70,7 @@
 |Nombre de la historia de usuario | Listar mascotas.|
 |Resumen de la historia de usuario | Como usuario quiero ver una lista de mascotas disponibles en el sistema.|
 |Criterios de aceptación |1. El listado debe devolver todos los datos con la relación simplificada del refugio (DetailDTO).<br>2. Debe permitir la búsqueda/filtrado opcional por: raza (`breed`), tamaño (`size`) y temperamento (`temperament`).|
-|Mockup| <img alt="2" src="https://github.com/user-attachments/assets/38fcbde5-8f75-4122-a7d2-c3f028029457" /> |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/7b5b2f3e-4cf9-4162-a4f2-03c3fe6c7919" /> |
 
 ## HU09
 |Elemento | Descripción|
