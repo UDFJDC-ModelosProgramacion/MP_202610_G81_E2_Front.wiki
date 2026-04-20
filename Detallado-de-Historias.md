@@ -88,7 +88,7 @@
 |Nombre de la historia de usuario | Solicitar adopción.|
 |Resumen de la historia de usuario | Como adoptante quiero solicitar la adopción de una mascota para iniciar formalmente el proceso de adopción.|
 |Criterios de aceptación |1. El sistema permite seleccionar una mascota disponible para adopción.<br>2. El sistema muestra un formulario para registrar la solicitud de adopción.<br>3. No se permite enviar la solicitud si no hay una mascota seleccionada.<br>4. La solicitud queda asociada al adoptante que la realiza.<br>5. La solicitud queda registrada con un estado inicial en el sistema.<br>6. Se muestra confirmación cuando la solicitud se registra correctamente.|
-|Mockup|<img width="1090" height="753" alt="Captura de pantalla 2026-04-19 a las 10 11 51 p  m" src="https://github.com/user-attachments/assets/5d536770-dd9f-4347-8d2a-c544f3b2d203" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/5d536770-dd9f-4347-8d2a-c544f3b2d203" />|
 
 ## HU11
 |Elemento | Descripción|
@@ -96,7 +96,7 @@
 |Nombre de la historia de usuario | Aprobar o rechazar solicitud de adopción.|
 |Resumen de la historia de usuario | Como shelter quiero aprobar o rechazar una solicitud de adopción para gestionar de forma segura y ordenada la entrega de una mascota.|
 |Criterios de aceptación |1. El sistema muestra al shelter la lista de solicitudes pendientes.<br>2. Se puede visualizar la información básica del adoptante y de la mascota asociada a la solicitud.<br>3. El shelter puede aprobar una solicitud pendiente.<br>4. El shelter puede rechazar una solicitud pendiente.<br>5. El sistema actualiza el estado de la solicitud según la decisión tomada.<br>6. Se muestra confirmación cuando la solicitud es aprobada o rechazada correctamente.|
-|Mockup|<img width="1133" height="694" alt="Captura de pantalla 2026-04-19 a las 10 27 55 p  m" src="https://github.com/user-attachments/assets/bd53d7d5-f490-4c6d-9fb0-ca2eef288b59" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/bd53d7d5-f490-4c6d-9fb0-ca2eef288b59" />|
 
 ## HU12
 |Elemento | Descripción|
@@ -104,7 +104,7 @@
 |Nombre de la historia de usuario | Ver estado de solicitud de adopción.|
 |Resumen de la historia de usuario | Como adoptante quiero consultar el estado de mi solicitud de adopción para conocer el avance del proceso.|
 |Criterios de aceptación |1. El sistema muestra al adoptante la lista de sus solicitudes de adopción.<br>2. Cada solicitud muestra la mascota asociada y la fecha de registro.<br>3. El sistema muestra el estado actual de cada solicitud.<br>4. El adoptante puede ver el detalle de una solicitud específica.<br>5. Solo se muestran las solicitudes del adoptante autenticado.<br>6. Si no existen solicitudes registradas, el sistema muestra un mensaje informativo.|
-|Mockup|<img alt="Captura de pantalla 2026-04-19 012628" src="https://github.com/user-attachments/assets/f8bfdd4d-2c90-4840-9331-1292175bc578" />|
+|Mockup|<img alt="image" src="https://github.com/user-attachments/assets/f8bfdd4d-2c90-4840-9331-1292175bc578" />|
 
 # Reviews / Extras
 **Encargado : Juan David Díaz Páez**
