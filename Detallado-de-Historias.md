@@ -1,6 +1,5 @@
 # Usuarios / Auth
 **Encargado : Sofía Rivera Fernández**
-
 ## HU01
 |Elemento | Descripción |
 |---------|-------------|
@@ -34,7 +33,9 @@
 |Nombre de la historia de usuario | Crear shelter.|
 |Resumen de la historia de usuario | Como shelter quiero registrar mi shelter en el sistema para poder publicar mascotas en adopción.|
 |Criterios de aceptación |1. El sistema permite ingresar datos básicos del refugio (nombre, dirección, teléfono, etc.). <br>2. Se validan los datos obligatorios. <br>3. El sistema registra el refugio correctamente en la base de datos. <br>4. Se muestra confirmación de creación exitosa.<br>5. Si los datos son incorrectos o faltan, se muestra un mensaje de error.|
-|Mockup|<img width="429" height="748" alt="Captura de pantalla 2026-04-19 a las 10 49 23 a  m" src="https://github.com/user-attachments/assets/da20f664-bd76-47d7-9fb7-c2953887d870" />|
+|Mockup|<img width="837" height="905" alt="Captura de pantalla 2026-04-19 a las 9 01 55 p  m" src="https://github.com/user-attachments/assets/46be7ef9-de26-4dda-924d-1b95599168c8" />|
+ 
+
 
 ## HU05
 |Elemento | Descripción|
@@ -42,7 +43,7 @@
 |Nombre de la historia de usuario | Listar shelters.|
 |Resumen de la historia de usuario | Como usuario quiero ver la lista de shelters disponibles para explorar opciones de adopción.|
 |Criterios de aceptación |1. El sistema muestra una lista de todos los refugios registrados. <br>2. Se muestra información básica de cada refugio en la lista. <br>3. Si no hay refugios registrados, se muestra un mensaje indicando que no hay resultados. <br>4. La lista se visualiza de forma clara y ordenada.|
-|Mockup| <img width="422" height="308" alt="Captura de pantalla 2026-04-19 a las 10 49 40 a  m" src="https://github.com/user-attachments/assets/f125b1aa-f8ab-41c2-be37-0d66caf83bb1" />|
+|Mockup||
 
 ## HU06
 |Elemento | Descripción|
@@ -50,7 +51,7 @@
 |Nombre de la historia de usuario | Ver detalle de shelter.|
 |Resumen de la historia de usuario | Como usuario quiero ver la información detallada de un shelter para conocer sus mascotas y datos de contacto.|
 |Criterios de aceptación |1. Al seleccionar un refugio, el sistema muestra sus datos de contacto y ubicación detalladamente. <br>2. Se muestra la lista de mascotas disponibles para adopción en dicho refugio. <br>3. Si el refugio no existe, se maneja el error adecuadamente. <br>4. La navegación desde la lista al detalle es fluida.|
-|Mockup|<img width="427" height="492" alt="Captura de pantalla 2026-04-19 a las 11 18 15 a  m" src="https://github.com/user-attachments/assets/afdb9c6e-a70c-44a4-a23d-4c4e18f8a541" />|
+|Mockup|img width="864" height="928" alt="Captura de pantalla 2026-04-19 a las 8 52 57 p  m" src="https://github.com/user-attachments/assets/146c27bd-b1b2-4fa7-9183-fced455fd3b5" />|
 
 # Mascotas / Pets
 **Encargado : Sergio Leonardo Moreno Granado**
@@ -115,7 +116,8 @@
 |Nombre de la historia de usuario | Crear reseña.|
 |Resumen de la historia de usuario | Como adoptante quiero crear una reseña a una mascota.|
 |Criterios de aceptación |1. Se debe tener una mascota para calificar y una calificación de 1 a 10.<br>2. Para poder calificar se necesita tener un proceso de adopción asociado.<br>3. Se registra la fecha en la que se hizo la reseña y el adoptante que lo hizo.|
-|Mockup| <img width="48%" alt="image" src="https://github.com/user-attachments/assets/ea2e0ef2-283e-45a2-aec0-1e2f15f0cdf7" /> <img width="48%" alt="image" src="https://github.com/user-attachments/assets/bda99e8e-4670-42d9-a451-1bc788243a54" /> |
+|Mockup| <br><img alt="image" src="https://github.com/user-attachments/assets/ea2e0ef2-283e-45a2-aec0-1e2f15f0cdf7" /> </br>
+<br> <img alt="image" src="https://github.com/user-attachments/assets/bda99e8e-4670-42d9-a451-1bc788243a54" /> </br> |
 
 ## HU14
 |Elemento | Descripción|
@@ -142,7 +144,7 @@
 |Nombre de la historia de usuario | Registrar veterinario.|
 |Resumen de la historia de usuario | Como administrador de refugio quiero registrar un veterinario en el sistema para asociarlo a los procesos médicos de las mascotas.|
 |Criterios de aceptación |1. El sistema permite ingresar los datos básicos del veterinario y su número de licencia.<br>2. Se puede asociar el veterinario a un refugio específico y definir sus especialidades.<br>3. El sistema valida que la información requerida esté presente y guarda el registro.<br>4. Se muestra un indicativo de registro exitoso.|
-|Mockup| <img width="48%" alt="image" src="https://github.com/user-attachments/assets/b669c1d4-3368-4e72-9fa8-6c314212c9f3" /> <img width="48%" alt="image" src="https://github.com/user-attachments/assets/8a4b0f6d-692b-4387-a4e3-8769eecb3360" /> |
+|Mockup| <img width="657" height="515" alt="image" src="https://github.com/user-attachments/assets/b669c1d4-3368-4e72-9fa8-6c314212c9f3" /><img width="598" height="515" alt="image" src="https://github.com/user-attachments/assets/8a4b0f6d-692b-4387-a4e3-8769eecb3360" /> |
 
 ## HU17
 |Elemento | Descripción|
@@ -150,7 +152,7 @@
 |Nombre de la historia de usuario | Listar veterinarios.|
 |Resumen de la historia de usuario | Como usuario quiero listar los veterinarios registrados, filtrando por especialidad o refugio, para ver la disponibilidad clínica.|
 |Criterios de aceptación |1. El sistema lista todos los veterinarios con su información principal.<br>2. Permite el filtrado por `speciality` o por el ID del `shelter`.<br>3. Se visualiza de manera clara la licencia y medios de contacto.|
-|Mockup|**Visualización general**<br><img width="98%" alt="image" src="https://github.com/user-attachments/assets/c9be0bf9-3cda-4158-bd70-2c28236520f0" /><br><br>**Filtros**<br><img width="48%" alt="image" src="https://github.com/user-attachments/assets/ba0bb9a8-ce91-474b-84b2-c5c9151ee176" /> <img width="48%" alt="image" src="https://github.com/user-attachments/assets/ed043f78-5517-4441-afe3-1fa3d70c2ab6" />|
+|Mockup|_**Visulización general**_<br> <img width="564" height="265" alt="image" src="https://github.com/user-attachments/assets/c9be0bf9-3cda-4158-bd70-2c28236520f0" /><br>**Filtros**<br><img width="407" height="308" alt="image" src="https://github.com/user-attachments/assets/ba0bb9a8-ce91-474b-84b2-c5c9151ee176" /><img width="407" height="308" alt="image" src="https://github.com/user-attachments/assets/ed043f78-5517-4441-afe3-1fa3d70c2ab6" />|
 
 ## HU18
 |Elemento | Descripción|
@@ -158,7 +160,7 @@
 |Nombre de la historia de usuario | Ver detalle de veterinario.|
 |Resumen de la historia de usuario | Como usuario quiero ver el detalle de un veterinario, incluyendo su número de licencia y agenda, para evaluar su disponibilidad.|
 |Criterios de aceptación |1. Al seleccionar un veterinario, el sistema despliega toda su información personal, de contacto y especialidades.<br>2. Se muestra el horario de disponibilidad (`availabilitySchedule`).<br>3. Muestra correctamente si pertenece a algún refugio.|
-|Mockup| <img width="48%" alt="image" src="https://github.com/user-attachments/assets/88152f4b-1a30-4a07-ad9c-a4970730f0b9" /> <img width="48%" alt="image" src="https://github.com/user-attachments/assets/e00d3a30-e2ef-442d-b062-34a433500d16" />|
+|Mockup| <img width="747" height="499" alt="image" src="https://github.com/user-attachments/assets/88152f4b-1a30-4a07-ad9c-a4970730f0b9" /><img width="754" height="247" alt="image" src="https://github.com/user-attachments/assets/e00d3a30-e2ef-442d-b062-34a433500d16" />|
 
 # Historial Médico / Eventos
 **Encargado : Karen Johanna Cabezas Herrera**
@@ -177,7 +179,8 @@
 |Nombre de la historia de usuario | Registrar evento médico.|
 |Resumen de la historia de usuario | Como veterinario quiero registrar eventos médicos (infecciones, medicamentos, vacunas) en el historial de una mascota para mantener el control sanitario al día.|
 |Criterios de aceptación |1. El sistema permite seleccionar el tipo de evento médico (infección, medicamento, procedimiento, vacuna).<br>2. El veterinario puede agregar observaciones, fechas de inicio/fin y un archivo adjunto si es necesario.<br>3. El evento queda permanentemente asociado al historial de la mascota.<br>4. Se muestra un mensaje de éxito tras guardar.|
-|Mockup| <img width="48%" alt="image" src="https://github.com/user-attachments/assets/8fb1c753-598a-4f8d-afe4-daea60ce533b" /> <img width="48%" alt="image" src="https://github.com/user-attachments/assets/ee39b45e-94db-4361-b7ec-a891e2d854d2" /> |
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/8fb1c753-598a-4f8d-afe4-daea60ce533b" /> 
+<img alt="image" src="https://github.com/user-attachments/assets/ee39b45e-94db-4361-b7ec-a891e2d854d2" /> |
 
 # Procesos de Adopción Extendidos
 **Encargado : Sergio Leonardo Moreno Granado**
