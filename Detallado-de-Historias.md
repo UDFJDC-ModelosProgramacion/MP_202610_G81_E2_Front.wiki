@@ -125,7 +125,7 @@
 |Nombre de la historia de usuario | Revisar reseña.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas hechas a una mascota.|
 |Criterios de aceptación |1. Se debe mostrar una lista de mascotas calificadas las cuales tienen una lista de reseñas hechas con anterioridad con su calificación promedio.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, fecha de la reseña y calificación.|
-|Mockup| <img width="649" height="365" alt="HU14_MP2Front" src="https://github.com/user-attachments/assets/e7fdbe95-87c8-4a29-a58a-391615e19541" />|
+|Mockup| <img alt="image" src="https://github.com/user-attachments/assets/5080ee48-d963-40d6-aa67-9110341ecf2e" /> |
 
 ## HU15
 |Elemento | Descripción|
