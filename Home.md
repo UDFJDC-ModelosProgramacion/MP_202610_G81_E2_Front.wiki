@@ -7,11 +7,6 @@
 | Sergio Leonardo Moreno Granado | Pets           | HU07 Crear mascota<br>HU08 Listar mascotas<br>HU09 Ver detalle de mascota |
 | Anderson Danilo Bonilla Martínez | Adopciones     | HU10 Solicitar<br>HU11 Aprobar/Rechazar<br>HU12 Ver estado |
 | Juan David Díaz Páez | Reviews/Extras | HU13 Crear review<br>HU14 Ver reviews<br>HU15 Historia éxito |
-| Sofía Rivera Fernández | Veterinarios/Clínica | HU16 Registrar<br>HU17 Listar<br>HU18 Ver detalle |
-| Karen Johanna Cabezas Herrera | Historial Médico | HU19 Consultar historia<br>HU20 Registrar evento |
-| Sergio Leonardo Moreno Granado | Adopciones Extendidas | HU21 Convivencia<br>HU22 Devolución |
-| Anderson Danilo Bonilla Martínez | Comunicación | HU23 Mensajes<br>HU24 Notificaciones |
-| Juan David Díaz Páez | Multimedia Refugios | HU25 Galería del refugio |
 
 # Detalle HU y Mockup
 
