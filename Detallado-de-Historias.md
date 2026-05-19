@@ -130,5 +130,5 @@
 |---------|------------|
 |Nombre de la historia de usuario | Historia de éxito.|
 |Resumen de la historia de usuario | Como adoptante o refugio quiero listar las reseñas de una mascota cuyo proceso de adopción haya sido exitoso.|
-|Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota, una breve descripción de la reseña y la fecha de final de adopción.|
+|Criterios de aceptación |1. Se debe mostrar una lista de mascotas cuyo proceso de adopción haya terminado de manera satisfactoria.<br>2. Se deben ver todos los datos que puede tener cada reseña: adoptante, mascota y una breve descripción de la reseña.|
 |Mockup| <img alt="image" src="https://github.com/user-attachments/assets/41c5f0eb-934e-4048-ba79-26c429e02738" /> |
